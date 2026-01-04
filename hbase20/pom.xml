@@ -59,7 +59,7 @@ LICENSE file.
     <dependency>
       <groupId>org.apache.hbase</groupId>
       <artifactId>hbase-shaded-client</artifactId>
-      <version>${hbase20.version}</version>
+      <version>2.6.4</version>
     </dependency>
     <dependency>
       <groupId>junit</groupId>

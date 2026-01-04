@@ -107,6 +107,7 @@ DATABASES = {
     "tarantool"    : "site.ycsb.db.TarantoolClient",
     "tablestore"   : "site.ycsb.db.tablestore.TableStoreClient",
     "zookeeper"    : "site.ycsb.db.zookeeper.ZKClient"
+    "fluss"        : "site.ycsb.db.fluss.FlussClient"
 }
 
 OPTIONS = {
